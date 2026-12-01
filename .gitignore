@@ -1,0 +1,61 @@
+# Private configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Dependencies and builds
+node_modules/
+dist/
+build/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+# Runtime data, corpora and weights
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/evaluation/*
+!data/evaluation/.gitkeep
+services/nlp/model_cache/
+services/nlp/training/runs/
+services/nlp/evaluation/data/*.csv
+services/nlp/evaluation/data/ctihal_attack.json
+services/nlp/evaluation/data/tram_negatives_sample.json
+services/nlp/evaluation/colab_results/ner/split_ner.json
+services/nlp/evaluation/colab_results/re/predictions_re_test.jsonl.gz
+services/nlp/evaluation/results/**/*_errors.json
+services/platform/app/uploads/*
+!services/platform/app/uploads/.gitkeep
+*.sqlite*
+*.db
+*.dump
+*.sql
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+*.npy
+*.zip
+# Academic deliverables and local recovery
+output/
+tmp/
+.local-backups/
+OpenThreat-GitHub/
+OpenThreat-Public/
+# Editors and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*.log
+
+services/nlp/docs/report_nlp_draft.md
